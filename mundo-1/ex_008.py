@@ -1,6 +1,6 @@
-# Exercício Python 008 - Conversor de medidas
+# Exercício Python 008 - Conversor de Medidas
 
-metros = float(input('Insira a quantidade a ser convertida em metros: '))
+metros = float(input('Informe a quantidade a ser convertida em metros: '))
 print(f'''
 
 Em dam: {metros / 10:.4f}
