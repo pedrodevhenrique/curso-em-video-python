@@ -1,6 +1,6 @@
 # Exercício Python 004 - Dissecando uma Variável
 
-texto = input('Insira um texto: ')
+texto = input('Informe um texto: ')
 print(f'''
 Contém apenas números? {texto.isnumeric()}
 Contém apenas letras? {texto.isalpha()}
