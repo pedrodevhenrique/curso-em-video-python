@@ -1,6 +1,6 @@
 # Exercício Python 006 - Dobro, Triplo, Raiz Quadrada
 
-numero = float(input('informe um número: '))
+numero = float(input('Informe um número: '))
 dobro = numero * 2
 triplo = numero * 3
 raiz = numero ** 0.5
