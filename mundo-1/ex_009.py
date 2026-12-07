@@ -1,4 +1,4 @@
-# Exercício 009 – Tabuada
+# Exercício Python 009 – Tabuada
 
 numero = int(input('Informe um número para ver sua tabuada: '))
 
