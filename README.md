@@ -19,9 +19,9 @@ Cada desafio fica em um arquivo, dentro da pasta do mundo a que pertence. A nume
 ```
 curso-em-video-python/
 ├── mundo-1/
-│ ├── ex_001.py
-│ ├── ex_002.py
-│ └── ...
+│   ├── ex_001.py
+│   ├── ex_002.py
+│   └── ...
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -33,7 +33,9 @@ No topo de cada arquivo deixo um comentário com o número e o nome do desafio.
 
 Com o Python instalado, é só chamar o arquivo pelo terminal:
 
+```
 python3 mundo-1/ex_003.py
+```
 
 Também funciona copiar o código e colar num compilador online, como o [OneCompiler](https://onecompiler.com/python). Foi assim que eu testei a maior parte deles, direto do celular.
 
