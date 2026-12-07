@@ -1,6 +1,6 @@
 # Exercício Python 005 - Antecessor e Sucessor
 
-numero = int(input(''Informe um número: '))
+numero = int(input('Informe um número: '))
 antecessor = numero - 1
 sucessor = numero + 1
 
