@@ -1,4 +1,4 @@
-# Exercício Python 012 - Calculando descontos
+# Exercício Python 012 - Calculando Descontos
 
 preco = float(input('Informe o preço do produto: '))
 desconto = float(input('Informe o desconto: ').replace(',', '.'))
