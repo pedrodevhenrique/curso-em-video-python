@@ -1,4 +1,4 @@
-# Exercício Python 003 - Somando dois números
+# Exercício Python 003 - Somando Dois Números
 
 n1 = float(input('Informe um número: '))
 n2 = float(input('Informe outro número: '))
