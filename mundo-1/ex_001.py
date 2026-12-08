@@ -1,3 +1,3 @@
-# Exercício Python 001 - Deixando tudo pronto
+# Exercício Python 001 - Deixando Tudo Pronto
 
 print('Olá, mundo!')
